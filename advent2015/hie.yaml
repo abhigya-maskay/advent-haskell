@@ -1,0 +1,7 @@
+cradle:
+  cabal:
+    - path: "src"
+      component: "lib:advent2015"
+
+    - path: "test"
+      component: "advent2015:test:advent2015-test"
